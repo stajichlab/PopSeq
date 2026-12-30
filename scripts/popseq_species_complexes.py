@@ -8,10 +8,12 @@ Sources (catalog/labels/complex_sources.csv has one row each):
     fgsc_published  catalog/labels/fgsc_species.csv: the F. graminearum species complex (FGSC). FusariumID files the
                     FGSC inside the F. sambucinum species complex (FSAMSC) and its records do not say which species are
                     FGSC, so FGSC membership comes from a published list. Those rows get complex FGSC, parent FSAMSC.
-    synonym_rule    a Fusarium name for each Neocosmospora species, because NCBI files most of them under Fusarium. The
-                    epithet as it is, and with the Latin ending of a neuter genus (-a -> -um, -is -> -e), e.g.
-                    Neocosmospora falciformis -> Fusarium falciformis and Fusarium falciforme. Only names no
-                    FusariumID species already holds, and only when one Neocosmospora species gives that name.
+    synonym_rule    a Fusarium name for each species FusariumID files under a genus split from Fusarium (Neocosmospora,
+                    Albonectria, Bisifusarium, Cyanonectria, Luteonectria, Rectifusarium, ...), because NCBI files many
+                    of them under Fusarium. The epithet as it is, and with the Latin ending of a neuter genus
+                    (-a -> -um, -is -> -e), e.g. Neocosmospora falciformis -> Fusarium falciformis and Fusarium
+                    falciforme. Only names no FusariumID species already holds, and only when one species gives that
+                    name.
 
 collapse = 1 for the complexes in --collapse (default FOSC): their species are not separable from a genome sketch
 (GmG bench F1 and GmG issue #294), so a consumer reports the complex instead of the species.
@@ -136,7 +138,7 @@ def build(records: list[dict], fgsc: list[str], collapse: set[str], fid_source: 
     aliases: dict[str, list[str]] = collections.defaultdict(list)
     for sp in table:
         g, ep = sp.split()[0], sp.split()[1]
-        if g == "Neocosmospora" and ep != "sp.":
+        if g != "Fusarium" and ep != "sp." and table[sp]["name_source"] == "fusariumid":
             for form in neuter_forms(ep):
                 aliases[f"Fusarium {form}"].append(sp)
     for alias, srcs in aliases.items():

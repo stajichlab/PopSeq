@@ -24,6 +24,7 @@ HEADERS = [
     "6|CBS 6|MN6|Neocosmospora floridana, Neocosmospora (previously the <em>F. solani</em> species complex)|tef1 (n1)",
     "7|CBS 7|MN7|Fusarium oldname (now synonym of Fusarium nirenbergiae), <em>F. oxysporum</em> species complex (FOSC)|rpb2 (n1)",
     "8|CBS 8|MN8|Atractium stilbaster, Atractium|tef1 (n1)",
+    "10|CBS 10|MN10|Albonectria decemcellularis, Albonectria (previously the <em>F. decemcellulare</em> species complex)|tef1 (n1)",
     "9|CBS 9|MN9|Fusarium vague, not assigned|tef1 (n1)",
 ]
 
@@ -67,6 +68,9 @@ def test_fasta_builds_complexes_fgsc_and_synonyms(tmp_path):
                        ("Fusarium floridanum", "floridana"), ("Fusarium floridana", "floridana")]:
         assert t[alias]["complex_code"] == "FSSC"
         assert t[alias]["name_source"] == "synonym_rule" and src in t[alias]["source_id"]
+    # other genera split from Fusarium get Fusarium names too
+    assert t["Fusarium decemcellulare"]["complex_code"] == "Albonectria"
+    assert t["Fusarium decemcellulare"]["name_source"] == "synonym_rule"
     # synonyms resolved, genus-only groups and unassigned names dropped
     assert "Fusarium oldname" not in t
     assert "Atractium stilbaster" not in t and "Fusarium vague" not in t
@@ -130,3 +134,7 @@ def test_committed_table_names_the_290_gaps():
     assert t["Fusarium floridanum"]["complex_code"] == "FSSC"
     assert t["Fusarium falciforme"]["complex_code"] == "FSSC"
     assert t["Fusarium poae"]["complex_code"] == "FSAMSC"
+    # GmG #294 coverage check: Fusarium names of species FusariumID files under other genera
+    assert t["Fusarium albosuccineum"]["complex_code"] == "Albonectria"
+    assert t["Fusarium dimerum"]["complex_code"] == "Bisifusarium"
+    assert t["Fusarium albidum"]["complex_code"] == "Luteonectria"

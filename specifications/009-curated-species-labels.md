@@ -139,12 +139,16 @@ Rules:
    FGSC species of Aoki et al. 2012 (JSM Mycotoxins 62:91-102), which follows Sarver et al. 2011. The 16th FGSC
    species of that paper is an informal *Fusarium* sp. (NRRL 34461) and has no name to match. Species described after
    2012 are not covered.
-3. **Synonyms by rule.** Each Neocosmospora species also gets a Fusarium name: the epithet as it is, and with a neuter
-   ending (-a to -um, -is to -e). Two of GmG's calls (*F. falciforme*, *F. floridanum*) were missed without the
+3. **Synonyms by rule.** Each species FusariumID files under a genus split from Fusarium (Neocosmospora, Albonectria,
+   Bisifusarium, Cyanonectria, Luteonectria, Rectifusarium and others) also gets a Fusarium name: the epithet as it
+   is, and with a neuter ending (-a to -um, -is to -e). Two of GmG's calls (*F. falciforme*, *F. floridanum*) were missed without the
    ending change (GmG #290). The rule is not checked against a nomenclature database; a name already held by a
-   FusariumID species, or given by two Neocosmospora species, is not added.
+   FusariumID species, or given by two species, is not added.
 
-UNMEASURED: how many NCBI species names in Fusarium and Neocosmospora the table still misses.
+Names the table misses: 2026-12-29, GmG's reference index (release 2026.10.5) held about 25 species names in the
+table's genera that the table does not name, for example *F. virguliforme*, *F. tucumaniae*, *F. brasiliense* and
+*F. vanettenii*; FusariumID's download has no record under those names. GmG
+`scripts/release_checks/complex_ani_check.py --index-meta` lists them. Adding them needs a curator.
 
 ## Next authorities
 

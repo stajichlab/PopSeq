@@ -8,11 +8,11 @@ Nothing moved and nothing was removed.
   it. FusariumID is the authority for every complex except the *F. graminearum* species complex (FGSC), which comes
   from a published list. The bare name to complex table is shipped.
 - **New table** `catalog/labels/species_complexes.csv`, built by the new `scripts/popseq_species_complexes.py` from
-  the FusariumID download of 2026-06-23 and `catalog/labels/fgsc_species.csv`. 888 names: 657 from FusariumID, 15
-  FGSC species from Aoki et al. 2012 (JSM Mycotoxins 62:91-102, following Sarver et al. 2011), 216 Fusarium names for
-  Neocosmospora species by rule. 54 FOSC names have `collapse` 1.
+  the FusariumID download of 2026-06-23 and `catalog/labels/fgsc_species.csv`. 947 names: 657 from FusariumID, 15
+  FGSC species from Aoki et al. 2012 (JSM Mycotoxins 62:91-102, following Sarver et al. 2011), 275 Fusarium names for
+  species FusariumID files under genera split from Fusarium (Neocosmospora, Albonectria, Bisifusarium, ...) by rule. 54 FOSC names have `collapse` 1.
 - **New table** `catalog/labels/complex_sources.csv`: one row per source, with the citation.
-- **Synonym rule:** a Neocosmospora species also gets a Fusarium name with the epithet as it is and with a neuter
+- **Synonym rule:** a species of a genus split from Fusarium also gets a Fusarium name with the epithet as it is and with a neuter
   ending (-a to -um, -is to -e). Without the ending change, *F. falciforme* and *F. floridanum* had no complex (GmG #290).
 - `scripts/popseq_labels_import.py` reads `catalog/labels/species_complexes.csv` by default for `label_complex`.
   Spec 009 no longer points to `crates/gmg-core/data/species_complexes.tsv` in GmG, which GmG removed.
