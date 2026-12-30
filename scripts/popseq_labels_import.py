@@ -2,7 +2,7 @@
 """Import curated species labels for genome assemblies from an authority (specification 009).
 
     uv run python scripts/popseq_labels_import.py --source-id fusariumid_gmg_f1_2026-06-23 --format gmg_fusariumid \\
-        --input genomes_labels.tsv --complexes species_complexes.tsv \\
+        --input genomes_labels.tsv \\
         --authority FusariumID --authority-release 2026-06-23 --project GmG --tool "..." --method "..." \\
         --reference "..." --date 2026-11-09 --refresh "2-3 times a year, after a FusariumID release"
 
@@ -139,7 +139,8 @@ def main(argv=None) -> int:
     ap.add_argument("--format", required=True, choices=sorted(FORMATS))
     ap.add_argument("--input", required=True, help="the producer table")
     ap.add_argument("--max-dist", type=float, default=0.01, help="largest distance that still gives a label")
-    ap.add_argument("--complexes", default="", help="species -> complex table (columns species, complex); optional")
+    ap.add_argument("--complexes", default="catalog/labels/species_complexes.csv",
+                    help="species -> complex table (columns species, complex); default catalog/labels/species_complexes.csv; '' for none")
     ap.add_argument("--assemblies", default="catalog/kingdom/fungi_assemblies.csv.gz")
     ap.add_argument("--runs", default="catalog/runs/fungi_all_runs.csv.gz")
     ap.add_argument("--labels-dir", default="catalog/labels")
