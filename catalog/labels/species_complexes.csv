@@ -1,0 +1,948 @@
+species,complex,complex_code,parent_code,collapse,name_source,source_id
+Albonectria albosuccinea,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,fusariumid,fusariumid_2026-06-23
+Albonectria guizhouensis,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,fusariumid,fusariumid_2026-06-23
+Albonectria rigidiuscula,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,fusariumid,fusariumid_2026-06-23
+Albonectria schimae,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium africanum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium allantoides,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium aseptatum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium australianum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium biseptatum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium cacticola,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium colchici,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium delphinoides,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium dimerum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium domesticum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium duo,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium hedylamarriae,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium keratinophilum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium lovelliae,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium lunatum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium namibense,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium nectrioides,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium penicilloides,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium penzigii,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium phloginum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium salinasense,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium sechiicola,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium solicola,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium sp. 1 (Zhang et al. 2025),Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Bisifusarium tonghuanum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,fusariumid,fusariumid_2026-06-23
+Cyanonectria bispora,Cyanonectria (formerly Fusarium buxicola species complex),Cyanonectria,,0,fusariumid,fusariumid_2026-06-23
+Cyanonectria buxi,Cyanonectria (formerly Fusarium buxicola species complex),Cyanonectria,,0,fusariumid,fusariumid_2026-06-23
+Cyanonectria cyanostoma,Cyanonectria (formerly Fusarium buxicola species complex),Cyanonectria,,0,fusariumid,fusariumid_2026-06-23
+Fusarium aberrans,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium abutilonis,Fusarium buharicum species complex (FBSC),FBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium acaciae-mearnsii,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium aconidiale,Fusarium citricola species complex (FCCSC),FCCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium acuminatum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium acutatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium acutispora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora acutispora)
+Fusarium acutisporum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora acutispora)
+Fusarium addoense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora addoensis)
+Fusarium addoensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora addoensis)
+Fusarium aethiopicum,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium aflagelliforme,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium africanum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium africanum)
+Fusarium agapanthi,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium aglaonematis,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium agreste,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium agrestense,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium akasia,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora akasia)
+Fusarium akasium,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora akasia)
+Fusarium albida,Luteonectria (formerly Fusarium albidum species complex),Luteonectria,,0,synonym_rule,synonym_rule (Luteonectria albida)
+Fusarium albidum,Luteonectria (formerly Fusarium albidum species complex),Luteonectria,,0,synonym_rule,synonym_rule (Luteonectria albida)
+Fusarium alboflava,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora alboflava)
+Fusarium alboflavum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora alboflava)
+Fusarium albosuccinea,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,synonym_rule,synonym_rule (Albonectria albosuccinea)
+Fusarium albosuccineum,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,synonym_rule,synonym_rule (Albonectria albosuccinea)
+Fusarium algeriense,Fusarium burgessii species complex (FburSC),FburSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium allantoides,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium allantoides)
+Fusarium aloetica,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium alpinum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium amaranthi,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium amblysporum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium ambrosia,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora ambrosia)
+Fusarium ambrosium,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora ambrosia)
+Fusarium amerosporum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium ampla,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora ampla)
+Fusarium amplum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora ampla)
+Fusarium ananatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium andiyazi,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium anguioides,Fusarium concolor species complex (FCOSC),FCOSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium anhuiense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora anhuiensis)
+Fusarium anhuiensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora anhuiensis)
+Fusarium annulatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium anoectochili,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium anthophilum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium aquatica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora aquatica)
+Fusarium aquaticum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium arbusti,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium arcuatisporum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium armeniacum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium arthrosporioides,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium aseptatum,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium asiaticum,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium atrofusca,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia atrofusca)
+Fusarium atrofuscum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia atrofusca)
+Fusarium atrovinosum,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium aurantia,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora aurantia)
+Fusarium aurantii,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium aurantium,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora aurantia)
+Fusarium australiana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora australiana)
+Fusarium australpacifica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora australpacifica)
+Fusarium australpacificum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora australpacifica)
+Fusarium austroafricanum,Fusarium concolor species complex (FCOSC),FCOSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium austroamericanum,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium avenaceum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium awan,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora awan)
+Fusarium awaxy,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium aywerte,Fusarium aywerte species complex,Fusarium aywerte species complex,,0,fusariumid,fusariumid_2026-06-23
+Fusarium babinda,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium bactridioides,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium bambusarum,Fusarium concolor species complex (FCOSC),FCOSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium bananae,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium bataticola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora bataticola)
+Fusarium bataticolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora bataticola)
+Fusarium begoniae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium bellum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium beomiforme,Fusarium burgessii species complex (FburSC),FburSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium bidentis,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium bilaiae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium biseptatum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium biseptatum)
+Fusarium bispora,Cyanonectria (formerly Fusarium buxicola species complex),Cyanonectria,,0,synonym_rule,synonym_rule (Cyanonectria bispora)
+Fusarium bisporum,Cyanonectria (formerly Fusarium buxicola species complex),Cyanonectria,,0,synonym_rule,synonym_rule (Cyanonectria bispora)
+Fusarium boothiae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora boothiae)
+Fusarium boothii,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium borneense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora borneensis)
+Fusarium borneensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora borneensis)
+Fusarium bostrycoides,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora bostrycoides)
+Fusarium brachiariae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium brachygibbosum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium brachypes,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium brachypodum,Fusarium buharicum species complex (FBSC),FBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium brasilicum,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium breve,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora brevis)
+Fusarium brevicatenulatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium brevicaudatum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium brevicona,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora brevicona)
+Fusarium breviconum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora brevicona)
+Fusarium brevis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora brevis)
+Fusarium bryceae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium buharicum,Fusarium buharicum species complex (FBSC),FBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium bulbicola,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium burgessii,Fusarium burgessii species complex (FburSC),FburSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium buxi,Cyanonectria (formerly Fusarium buxicola species complex),Cyanonectria,,0,synonym_rule,synonym_rule (Cyanonectria buxi)
+Fusarium caapi,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium caatingaense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium cacticola,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium cacticola)
+Fusarium cacticolum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium cacticola)
+Fusarium californicum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium camelliae,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium campestre,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium camptoceras,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium caricae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora caricae)
+Fusarium carinatum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium carminascens,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium cartwrightiae,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium casha,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium cassiae,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium castaneophilum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium catenata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora catenata)
+Fusarium catenatum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora catenata)
+Fusarium cateniforme,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium caulicola,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium celtidicola,Fusarium citricola species complex (FCCSC),FCCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium celtidicolum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia celtidicola)
+Fusarium cerealis,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium chaquense,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium chiangraiense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium chinhoyiense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium chlamydocopiosum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium chlamydosporum,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium chongqingense,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium chromolaenae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium chuoi,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium cicatricum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia cicatricum)
+Fusarium cili,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium circinatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium citri,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium citri-sinensis,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium citricola,Fusarium citricola species complex (FCCSC),FCCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium citricolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora citricola)
+Fusarium citrullicola,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium clavata,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia clavata)
+Fusarium clavatum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia clavata)
+Fusarium clavus,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium coffeatum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium coffeibaccae,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium coicis,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium colchici,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium colchici)
+Fusarium commune,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium compactum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium concentricum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium concolor,Fusarium concolor species complex (FCOSC),FCOSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium contaminatum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium continuum,Fusarium torreyae species complex (FtorSC),FtorSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium convolutans,Fusarium buharicum species complex (FBSC),FBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium coriorum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium cortaderiae,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium crassa,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora crassa)
+Fusarium crassum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora crassa)
+Fusarium cristobalense,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium crocatum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium croceum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium cryptoseptata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora cryptoseptata)
+Fusarium cryptoseptatum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora cryptoseptata)
+Fusarium cucurbitae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora cucurbitae)
+Fusarium cugenangense,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium culmorum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium cultriforme,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium cumulatum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium curculicola,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium curvatum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium cuspidatum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium cyanescens,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora cyanescens)
+Fusarium cyanostoma,Cyanonectria (formerly Fusarium buxicola species complex),Cyanonectria,,0,synonym_rule,synonym_rule (Cyanonectria cyanostoma)
+Fusarium cyanostomum,Cyanonectria (formerly Fusarium buxicola species complex),Cyanonectria,,0,synonym_rule,synonym_rule (Cyanonectria cyanostoma)
+Fusarium cygneum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium cymbidii,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium dactylidis,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium delphinoides,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium delphinoides)
+Fusarium dendranthematis,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium dendrobii,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium denticulatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium desmazieri,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia desmazieri)
+Fusarium dhileepanii,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium dimerum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium dimerum)
+Fusarium diminuta,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora diminuta)
+Fusarium diminutum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora diminuta)
+Fusarium dimorpha,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora dimorpha)
+Fusarium dimorphosporum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium dimorphum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora dimorpha)
+Fusarium diversisporum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium dlaminii,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium dolichosporum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium domesticum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium domesticum)
+Fusarium dracaenophilum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium drepaniforme,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora drepaniformis)
+Fusarium drepaniformis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora drepaniformis)
+Fusarium duo,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium duo)
+Fusarium duofalcatisporum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium duolechatii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora duolechatii)
+Fusarium duoseptatum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium duplosperma,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora duplosperma)
+Fusarium duplospermum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora duplosperma)
+Fusarium easleyae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora easleyae)
+Fusarium echinatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium ednaryaniae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium elaeagni,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium elaeidis,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium elegans,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora elegans)
+Fusarium endophyticum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium epipeda,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora epipeda)
+Fusarium epipedum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora epipeda)
+Fusarium equiseti,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium erosum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium euwallaceae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora euwallaceae)
+Fusarium extenuatum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fabacearum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium falciforme,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora falciformis)
+Fusarium falciformis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora falciformis)
+Fusarium falsibabinda,Fusarium falsibabinda species complex (FFBSC),FFBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fangfangiae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora fangfangiae)
+Fusarium fasciculatum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fecundum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium ferruginea,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora ferruginea)
+Fusarium ferrugineum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora ferruginea)
+Fusarium fici,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium ficicrescens,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium flagelliforme,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium flavoides,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium flocciferum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium floridana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora floridana)
+Fusarium floridanum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora floridana)
+Fusarium floriferum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium foetens,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium fracticaudum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fractiflexum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fragariae,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fredkrugeri,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fructicola,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fujianense,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fujikuroi,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium fungicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora fungicola)
+Fusarium fungicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora fungicola)
+Fusarium gaditjirrii,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium galbana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora galbana)
+Fusarium galbanum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora galbana)
+Fusarium gamsii,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium gamtoosense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora gamtoosensis)
+Fusarium gamtoosensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora gamtoosensis)
+Fusarium gannanense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora gannanensis)
+Fusarium gannanensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora gannanensis)
+Fusarium geijerae,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium geoasparagicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora geoasparagicola)
+Fusarium geoasparagicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora geoasparagicola)
+Fusarium gerlachii,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium germainiae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium gerryae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora gerryae)
+Fusarium giganteum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium gladiolum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium globosum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium glycines,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium goeppertmayerae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium goolgardi,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium gossypinum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium gracilipes,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium graminearum,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium graminum,Fusarium heterosporum species complex (FHSC),FHSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium grosmichelii,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium guadeloupense,Fusarium buharicum species complex (FBSC),FBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium guangdongense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium guangdongensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora guangdongensis)
+Fusarium guilinense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium guizhouense,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium guizhouensis,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,synonym_rule,synonym_rule (Albonectria guizhouensis)
+Fusarium gummosum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium guttiforme,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium haematococca,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora haematococca)
+Fusarium haematococcum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora haematococca)
+Fusarium hainanense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium hamatum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium hamliniae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora hamliniae)
+Fusarium hanswilhelmii,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium hechiense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium hedylamarriae,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium hedylamarriae)
+Fusarium hengyangense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora hengyangensis)
+Fusarium hengyangensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora hengyangensis)
+Fusarium heslopiae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium heterosporum,Fusarium heterosporum species complex (FHSC),FHSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium hexaseptatum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium hispanica,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia hispanica)
+Fusarium hispanicum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia hispanica)
+Fusarium hoodiae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium hordeum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium hostae,Fusarium redolens species complex (FRSC),FRSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium houttuyniae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium humicola,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium humuli,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium hunanense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium hydei,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium hypertrophia,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora hypertrophia)
+Fusarium hypertrophium,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora hypertrophia)
+Fusarium hypothenemi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora hypothenemi)
+Fusarium idabrowneae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium illudens,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora illudens)
+Fusarium incarnatum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium indicum,Fusarium concolor species complex (FCOSC),FCOSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium inflexum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium ipomoeae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium ipomoeicola,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium iranicum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium irdabamae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium irregulare,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium jinanense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium joanfreemaniae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium juglandicola,Fusarium citricola species complex (FCCSC),FCCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium kalimantanense,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium kamalianum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium kangmaense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium kazakhstanicum,Fusarium burgessii species complex (FburSC),FburSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium keleraja,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora keleraja)
+Fusarium kelerajum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora keleraja)
+Fusarium keratinophilum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium keratinophilum)
+Fusarium keratoplastica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora keratoplastica)
+Fusarium keratoplasticum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora keratoplastica)
+Fusarium khuzestanicum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium kirstenboschense,Fusarium redolens species complex (FRSC),FRSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium konzum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium kotabaruense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium kunmingense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora kunmingensis)
+Fusarium kunmingensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora kunmingensis)
+Fusarium kuroshio,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora kuroshio)
+Fusarium kurunegalense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora kurunegalensis)
+Fusarium kurunegalensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora kurunegalensis)
+Fusarium kyushuense,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium lacertarum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium lactis,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium landiae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium langsethiae,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium languescens,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium lateritium,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium lechatii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora lechatii)
+Fusarium leptum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium lerouxii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora lerouxii)
+Fusarium leucaenae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora leucaenae)
+Fusarium liaoningense,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium libertatis,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium lichenicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora lichenicola)
+Fusarium lichenicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora lichenicola)
+Fusarium liriodendri,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora liriodendri)
+Fusarium liriopes,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium lithocarpi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora lithocarpi)
+Fusarium liupanshuiense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora liupanshuiensis)
+Fusarium liupanshuiensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora liupanshuiensis)
+Fusarium longicaudatum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium longicolle,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium longicornicola,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium longifundum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium longipes,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium longissima,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora longissima)
+Fusarium longissimum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora longissima)
+Fusarium louisalawsoniae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium louisianense,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium lovelliae,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium lovelliae)
+Fusarium luffae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium lumajangense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium lunatum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium lunatum)
+Fusarium lunulosporum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium lyarnte,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium macnamarae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora macnamarae)
+Fusarium macrospora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora macrospora)
+Fusarium macrosporum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora macrospora)
+Fusarium madaense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium magnoliae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora magnoliae)
+Fusarium magnoliae-champaca,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium magnum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mahasenii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora mahasenii)
+Fusarium makinsoniae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium malawiense,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mangiferae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mangrovei,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora mangrovei)
+Fusarium maoershanica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora maoershanica)
+Fusarium maoershanicum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora maoershanica)
+Fusarium marasasianum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mariamitchelliae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mariecurieae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium martii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora martii)
+Fusarium massalimae,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mastigosporum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium medogense,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium meitneriae,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mekan,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora mekan)
+Fusarium menglaense,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium meridionale,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium merkxiana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora merkxiana)
+Fusarium merkxianum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora merkxiana)
+Fusarium mesoamericanum,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium metavorans,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora metavorans)
+Fusarium mexicanum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mianyangense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium microconidium,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium microcyclum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium microsporellum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium minutum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mirum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium miscanthi,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium monophialidicum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium montana,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia montana)
+Fusarium montanum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia montana)
+Fusarium mori,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora mori)
+Fusarium mourae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium moutoniae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium mucidum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mucronatum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium multiceps,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium mundagurra,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium musae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium musarum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium myrtaceicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora myrtaceicola)
+Fusarium myrtaceicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora myrtaceicola)
+Fusarium namibense,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium namibense)
+Fusarium nanum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium napiforme,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium nashariae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium nectrioides,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium nectrioides)
+Fusarium nedongense,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium neerlandica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora neerlandica)
+Fusarium neerlandicum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora neerlandica)
+Fusarium nelsonii,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium nematophila,Luteonectria (formerly Fusarium albidum species complex),Luteonectria,,0,synonym_rule,synonym_rule (Luteonectria nematophila)
+Fusarium nematophilum,Luteonectria (formerly Fusarium albidum species complex),Luteonectria,,0,synonym_rule,synonym_rule (Luteonectria nematophila)
+Fusarium neoequiseti,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium neoglobosum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium neolongifundum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium neoscirpi,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium neosemitectum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium nepalense,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium newnesense,Fusarium newnesense species complex (FnewSC),FnewSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium nirenbergiae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium nirenbergiana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora nirenbergiana)
+Fusarium nirenbergianum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora nirenbergiana)
+Fusarium nisikadoi,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium nodosum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium noneumartii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora noneumartii)
+Fusarium nothincarnatum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium nygamai,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium nyingchiense,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium obliquiseptata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora obliquiseptata)
+Fusarium obliquiseptatum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora obliquiseptata)
+Fusarium oblonga,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora oblonga)
+Fusarium oblongum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora oblonga)
+Fusarium odoratissimum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium oligoseptata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora oligoseptata)
+Fusarium oligoseptatum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora oligoseptata)
+Fusarium oliniae,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium ophioides,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium oryzicola,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium oxysporum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium pacificum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium paeoniae,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pallidimors,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pallidimors)
+Fusarium palustre,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium panlongense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium paphiopedili,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora paphiopedili)
+Fusarium papillata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora papillata)
+Fusarium papillatum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora papillata)
+Fusarium parabolicum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium paraclavum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium paraeumartii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora paraeumartii)
+Fusarium paramacrospora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora paramacrospora)
+Fusarium paramacrosporum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora paramacrospora)
+Fusarium paranisikadoi,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium paraodoratissimum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium parceramosa,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora parceramosa)
+Fusarium parceramosum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora parceramosa)
+Fusarium parvisorum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pascuum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium passiflorae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora passiflorae)
+Fusarium penicilloides,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium penicilloides)
+Fusarium pentaseptatum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium penzigii,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium penzigii)
+Fusarium pernambucanum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium perseae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora perseae)
+Fusarium persicinum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pertiae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pertiae)
+Fusarium peruvianum,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium peseshetiae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium petroliphila,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora petroliphila)
+Fusarium petroliphilum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora petroliphila)
+Fusarium phalaenopside,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora phalaenopsidis)
+Fusarium phalaenopsidis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pharetrum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium phaseoli,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora phaseoli)
+Fusarium phialophorum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium phloginum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium phloginum)
+Fusarium phoenicis,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium phyllophilum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pilosicola,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pininemorale,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pipere,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora piperis)
+Fusarium piperis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora piperis)
+Fusarium pisi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pisi)
+Fusarium plagianthi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora plagianthi)
+Fusarium planum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium platysporum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium poae,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium populicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora populicola)
+Fusarium populicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora populicola)
+Fusarium potentillae,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium praegraminearum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pratense,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium prieskaense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium primavesiae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium procumbens,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium proliferatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium protoensiforme,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora protoensiformis)
+Fusarium protoensiformis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora protoensiformis)
+Fusarium pruni,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pseudensiforme,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pseudensiformis)
+Fusarium pseudensiformis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pseudensiformis)
+Fusarium pseudocircinatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pseudograminearum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pseudolongipes,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pseudonygamai,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pseudopisi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pseudopisi)
+Fusarium pseudoradicicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pseudoradicicola)
+Fusarium pseudoradicicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pseudoradicicola)
+Fusarium pseudotonkinense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pseudotonkinensis)
+Fusarium pseudotonkinensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora pseudotonkinensis)
+Fusarium puerense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium pulchrum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium purangense,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium purpureum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium qiannanense,Fusarium heterosporum species complex (FHSC),FHSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium queenslandica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora queenslandica)
+Fusarium queenslandicum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium quercicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora quercicola)
+Fusarium quercicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora quercicola)
+Fusarium ramigenum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium ramsdenii,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rectiphora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora rectiphora)
+Fusarium rectiphorum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora rectiphora)
+Fusarium redolens,Fusarium redolens species complex (FRSC),FRSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium regulare,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora regularis)
+Fusarium regularis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora regularis)
+Fusarium rekana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora rekana)
+Fusarium rekanum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora rekana)
+Fusarium reticulatae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora reticulatae)
+Fusarium reticulatum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rhinolophi,Fusarium nisikadoi species complex (FNSC),FNSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rhizicola,Fusarium redolens species complex (FRSC),FRSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rhizophorae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora rhizophorae)
+Fusarium rigidiuscula,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,synonym_rule,synonym_rule (Albonectria rigidiuscula)
+Fusarium rigidiusculum,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,synonym_rule,synonym_rule (Albonectria rigidiuscula)
+Fusarium riograndense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora riograndensis)
+Fusarium riograndensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora riograndensis)
+Fusarium robinianum,Rectifusarium (formerly Fusarium ventricosum species complex),Rectifusarium,,0,synonym_rule,synonym_rule (Rectifusarium robinianum)
+Fusarium robusta,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora robusta)
+Fusarium robustum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rosae-roxburghii,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium rosendophyticum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rosiradicicola,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rubellum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rubicola,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rufum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium rugosa,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora rugosa)
+Fusarium rugosum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora rugosa)
+Fusarium ruscicola,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia ruscicola)
+Fusarium ruscicolum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia ruscicola)
+Fusarium ruthhalliae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sacchari,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sagittatum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium salinasense,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium salinasense)
+Fusarium salinense,Fusarium citricola species complex (FCCSC),FCCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sambucinum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium samuelsii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora samuelsii)
+Fusarium sangayamense,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium sanyaense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sarcochroum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium scabridum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium scalesiae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium schimae,Albonectria (formerly Fusarium decemcellulare species complex),Albonectria,,0,synonym_rule,synonym_rule (Albonectria schimae)
+Fusarium scirpi,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sechiicola,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium sechiicola)
+Fusarium sechiicolum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium sechiicola)
+Fusarium secorum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium seculiforme,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium semanoti,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium serpentinum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium setosum,Setofusarium (formerly Fusarium decemcellulare species complex),Setofusarium,,0,synonym_rule,synonym_rule (Setofusarium setosum)
+Fusarium shigatseense,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sibiricum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium siculi,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium silvicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora silvicola)
+Fusarium silvicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora silvicola)
+Fusarium sinense,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sinica,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia sinica)
+Fusarium sinicum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia sinica)
+Fusarium solani,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora solani)
+Fusarium solicola,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium solicola)
+Fusarium solicolum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium solicola)
+Fusarium sorabjiae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora sorabjiae)
+Fusarium sororula,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. (Thao et al. 2025),Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 1 MMC-2024 (Costa et al. 2024),Fusarium citricola species complex (FCCSC),FCCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 1 in FBSC (O'Donnell et al. 2022),Fusarium buharicum species complex (FBSC),FBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 1 in FOSC (Crous et al. 2021),Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 2 MMC-2024 (Costa et al. 2024),Fusarium citricola species complex (FCCSC),FCCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 2 in FBSC (O'Donnell et al. 2022),Fusarium buharicum species complex (FBSC),FBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 2 in FOSC (Crous et al. 2021),Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 3 MMC-2024 (Costa et al. 2024),Fusarium heterosporum species complex (FHSC),FHSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 3 in FOSC (Crous et al. 2021),Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 4 MMC-2024 (Costa et al. 2024),Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 5 MMC-2024 (Costa et al. 2024),Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 6 MMC-2024 (Costa et al. 2024),Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 7 MMC-2024 (Costa et al. 2024) (=FTSC 18),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 8 MMC-2024 (Costa et al. 2024),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. 9 MMC-2024 (Costa et al. 2024),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FIESC 22 (O'Donnell et al. 2010),Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FIESC 27 (O'Donnell et al. 2009),Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FIESC 30 (O'Donnell et al. 2012),Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FIESC 32 (Xia et al. 2019),Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FIESC 8 (O'Donnell et al. 2009),Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FSAMSC sp. nov. A,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FSAMSC sp. nov. B,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FSAMSC sp. nov. C,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 10 (O'Donnell et al. 2012),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 11 (O'Donnell et al. 2018),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 17 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 18 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 19 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 20 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 21 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 22 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 23 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 24 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 25 (Laraba et al. 2022),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. FTSC 8 (O'Donnell et al. 2012),Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. in FFSC (Lombard et al. 2022),Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. nov. 1 (Dewing et al. 2025),Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. nov.-11 (Laraba et al. 2021),Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. nov.-13 (Laraba et al. 2021),Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. nov.-2 (Laraba et al. 2021),Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. nov.-31 (Laraba et al. 2021),Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp. nov.-7 (Laraba et al. 2021),Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sp.#FLSC,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium spartum,Fusarium redolens species complex (FRSC),FRSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium spathulata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora spathulata)
+Fusarium spathulatum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora spathulata)
+Fusarium spinosum,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium spinulosa,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora spinulosa)
+Fusarium spinulosum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora spinulosa)
+Fusarium sporodochiale,Fusarium chlamydosporum species complex (FCSC),FCSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sporotrichioides,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium steppicola,Fusarium steppicola species complex (FSTEPSC),FSTEPSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium stercicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora stercicola)
+Fusarium stercicolum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora stercicola)
+Fusarium sterilihyphosum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium stilboides,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium stramineum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium striatispora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora striatispora)
+Fusarium striatisporum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora striatispora)
+Fusarium subcylindroides,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium subflagellisporum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium subglutinans,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sublunatum,Fusarium buharicum species complex (FBSC),FBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium subtropicale,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium succisae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sudanense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sulawesiense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium suttoniana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora suttoniana)
+Fusarium suttonianum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora suttoniana)
+Fusarium sylviaearleae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium symmetricum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium sympodiale,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium taii,Fusarium concolor species complex (FCOSC),FCOSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tanahbumbuense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tangerinum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tardichlamydosporum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium taxodii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium temperatum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tenuicristata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tenuicristata)
+Fusarium tenuicristatum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tenuicristata)
+Fusarium termitarium,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium terricola,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium teslae,Fusarium concolor species complex (FCOSC),FCOSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium thailandica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora thailandica)
+Fusarium thailandicum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora thailandica)
+Fusarium thapsinum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium theobromae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora theobromae)
+Fusarium tibetense,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium tjaetaba,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tjaynera,Fusarium aywerte species complex,Fusarium aywerte species complex,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tonghuanum,Bisifusarium (formerly Fusarium dimerum species complex),Bisifusarium,,0,synonym_rule,synonym_rule (Bisifusarium tonghuanum)
+Fusarium tongrenense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tonkinense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tonkinensis)
+Fusarium tonkinensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tonkinensis)
+Fusarium torreyae,Fusarium torreyae species complex (FtorSC),FtorSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium torulosum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium toxicum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium transvaalense,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tricinctum,Fusarium tricinctum species complex (FTSC),FTSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium triseptatum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium tropicale,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium tuaranense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tuaranensis)
+Fusarium tuaranensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tuaranensis)
+Fusarium tuberculata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tuberculata)
+Fusarium tuberculatum,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium tumidisperma,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tumidisperma)
+Fusarium tumidispermum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora tumidisperma)
+Fusarium tupiense,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium udum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium uniphialidica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora uniphialidica)
+Fusarium uniphialidicum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora uniphialidica)
+Fusarium unshiu,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora unshiu)
+Fusarium ussurianum,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium valentineae,Fusarium falsibabinda species complex (FFBSC),FFBSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium vanleeuwenii,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium variasi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora variasi)
+Fusarium varsavskyanum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium vasinfecta,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora vasinfecta)
+Fusarium vasinfectum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora vasinfecta)
+Fusarium vaughaniae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium velutinum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium venenatum,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium ventricosum,Rectifusarium (formerly Fusarium ventricosum species complex),Rectifusarium,,0,synonym_rule,synonym_rule (Rectifusarium ventricosum)
+Fusarium verae,Fusarium torreyae species complex (FtorSC),FtorSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium vermicularioides,Fusarium sambucinum species complex (FSAMSC),FSAMSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium verruculosum,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium verticillioides,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium veterinarium,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium volatile,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium vorosii,Fusarium graminearum species complex (FGSC),FGSC,FSAMSC,0,published_list,aoki_2012_fgsc
+Fusarium wangariae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora wangariae)
+Fusarium warna,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora warna)
+Fusarium warnum,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora warna)
+Fusarium weifangense,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium wenshanense,Fusarium lateritium species complex (FLSC),FLSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium wereldwijsianum,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium werrikimbe,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium wimaladesilvae,Fusarium oxysporum species complex (FOSC),FOSC,,1,fusariumid,fusariumid_2026-06-23
+Fusarium woodroofeae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium xizangense,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora xizangensis)
+Fusarium xizangensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,synonym_rule,synonym_rule (Neocosmospora xizangensis)
+Fusarium xylarioides,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium xylosmatis,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium xyrophilum,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium youattiae,Fusarium fujikuroi species complex (FFSC),FFSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium yuasae,Fusarium incarnatum-equiseti species complex (FIESC),FIESC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium yunnanense,Fusarium yunnanense species complex (FYSC),FYSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium zanthoxyli,Fusarium torreyae species complex (FtorSC),FtorSC,,0,fusariumid,fusariumid_2026-06-23
+Fusarium zealandica,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia zealandica)
+Fusarium zealandicum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,synonym_rule,synonym_rule (Geejayessia zealandica)
+Geejayessia atrofusca,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia celtidicola,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia cicatricum,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia clavata,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia desmazieri,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia hispanica,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia montana,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia ruscicola,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia sinica,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Geejayessia zealandica,Geejayessia (formerly Fusarium staphyleae species complex),Geejayessia,,0,fusariumid,fusariumid_2026-06-23
+Luteonectria albida,Luteonectria (formerly Fusarium albidum species complex),Luteonectria,,0,fusariumid,fusariumid_2026-06-23
+Luteonectria nematophila,Luteonectria (formerly Fusarium albidum species complex),Luteonectria,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora acutispora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora addoensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora akasia,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora alboflava,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora ambrosia,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora ampla,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora anhuiensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora aquatica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora aurantia,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora australiana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora australpacifica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora awan,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora bataticola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora boothiae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora borneensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora bostrycoides,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora brevicona,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora brevis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora caricae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora catenata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora citricola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora crassa,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora cryptoseptata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora cucurbitae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora cyanescens,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora diminuta,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora dimorpha,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora drepaniformis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora duolechatii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora duplosperma,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora easleyae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora elegans,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora epipeda,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora euwallaceae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora falciformis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora fangfangiae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora ferruginea,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora floridana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora fungicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora galbana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora gamsii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora gamtoosensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora gannanensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora geoasparagicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora gerryae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora guangdongensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora haematococca,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora hamliniae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora hengyangensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora hypertrophia,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora hypothenemi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora illudens,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora ipomoeae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora keleraja,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora keratoplastica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora kunmingensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora kuroshio,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora kurunegalensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora lechatii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora lerouxii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora leucaenae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora lichenicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora liriodendri,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora lithocarpi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora liupanshuiensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora longissima,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora macnamarae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora macrospora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora magnoliae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora mahasenii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora mangrovei,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora maoershanica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora martii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora mekan,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora merkxiana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora metavorans,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora mori,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora myrtaceicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora neerlandica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora nelsonii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora nirenbergiana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora noneumartii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora obliquiseptata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora oblonga,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora oligoseptata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora pallidimors,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora paphiopedili,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora papillata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora paraeumartii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora paramacrospora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora parceramosa,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora passiflorae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora perseae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora pertiae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora petroliphila,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora phalaenopsidis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora phaseoli,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora piperis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora pisi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora plagianthi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora populicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora protoensiformis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora pseudensiformis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora pseudopisi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora pseudoradicicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora pseudotonkinensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora queenslandica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora quercicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora rectiphora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora regularis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora rekana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora reticulatae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora rhizophorae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora riograndensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora robusta,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora rugosa,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora samuelsii,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora silvicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora solani,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sorabjiae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. AF-13,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. AF-14,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. AF-15,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. AF-16,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. AF-17,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. AF-18,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. AF-6,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. AF-9,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. FSSC 12,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora sp. FSSC 40,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora spathulata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora spinulosa,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora stercicola,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora striatispora,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora suttoniana,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora tenuicristata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora thailandica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora theobromae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora tonkinensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora tuaranensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora tuberculata,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora tumidisperma,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora uniphialidica,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora unshiu,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora variasi,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora vasinfecta,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora wangariae,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora warna,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Neocosmospora xizangensis,Neocosmospora (formerly Fusarium solani species complex),FSSC,,0,fusariumid,fusariumid_2026-06-23
+Rectifusarium robinianum,Rectifusarium (formerly Fusarium ventricosum species complex),Rectifusarium,,0,fusariumid,fusariumid_2026-06-23
+Rectifusarium ventricosum,Rectifusarium (formerly Fusarium ventricosum species complex),Rectifusarium,,0,fusariumid,fusariumid_2026-06-23
+Setofusarium setosum,Setofusarium (formerly Fusarium decemcellulare species complex),Setofusarium,,0,fusariumid,fusariumid_2026-06-23

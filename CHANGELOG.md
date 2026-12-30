@@ -4,6 +4,27 @@
 
 - **Curated names for 30 fusarioid assemblies** (issue #66, owner decision 2026-12-30). Their NCBI species is in a different *Fusarium* species complex than the FusariumID marker label; whole-genome ANI confirms the marker complex for all 30 (nearest trusted-label genome in the marker complex, the NCBI complex 0.036-0.21 further; GmG bench F294 `confirm_labels.py`). `curated_species` is the marker species; `curated_note` gives the evidence and says when the species rests on the markers alone. 13 "*F. lateritium*" of one submission (9 FCCSC, 3 FSAMSC, 1 *Neocosmospora*), 11 "*F. oxysporum*" (FFSC, FNSC, FRSC, FSSC) and 6 others, among them GCA_002196585.2 (FUS01, *F. fujikuroi* → *F. nirenbergiae*). 17 rows of `run_labels.csv.gz` follow.
 - New `scripts/popseq_labels_curate.py`: sets `curated_species` / `curated_note` from a table, and nothing else (spec 009 rule 3).
+## 2026-12-29: species complex table; schema 1.4.0 (GmG issue #294)
+
+Nothing moved and nothing was removed.
+
+- **Decision (owner, GmG #294):** PopSeq owns the species name to species complex table; GmG links to it and reads
+  it. FusariumID is the authority for every complex except the *F. graminearum* species complex (FGSC), which comes
+  from a published list. The bare name to complex table is shipped.
+- **New table** `catalog/labels/species_complexes.csv`, built by the new `scripts/popseq_species_complexes.py` from
+  the FusariumID download of 2026-06-23 and `catalog/labels/fgsc_species.csv`. 947 names: 657 from FusariumID, 15
+  FGSC species from Aoki et al. 2012 (JSM Mycotoxins 62:91-102, following Sarver et al. 2011), 275 Fusarium names for
+  species FusariumID files under genera split from Fusarium (Neocosmospora, Albonectria, Bisifusarium, ...) by rule. 54 FOSC names have `collapse` 1.
+- **New table** `catalog/labels/complex_sources.csv`: one row per source, with the citation.
+- **Synonym rule:** a species of a genus split from Fusarium also gets a Fusarium name with the epithet as it is and with a neuter
+  ending (-a to -um, -is to -e). Without the ending change, *F. falciforme* and *F. floridanum* had no complex (GmG #290).
+- `scripts/popseq_labels_import.py` reads `catalog/labels/species_complexes.csv` by default for `label_complex`.
+  Spec 009 no longer points to `crates/gmg-core/data/species_complexes.tsv` in GmG, which GmG removed.
+- **Schema 1.3.0 to 1.4.0** (minor: two tables added). `catalog/index.json` and `catalog/api/` are regenerated; the
+  API files change only in `popseq_schema`, and `api/index.json` also in its date. Spec 007 has the 1.4.0 row, spec
+  009 the section "Species complexes".
+- **Tests:** `tests/test_species_complexes.py` (fixture of invented FusariumID headers; consistency of the committed
+  table).
 
 ## 2026-11-21: runs with no species taxid get their own table; verb `unplaced`; schema 1.3.0 (issue #22)
 

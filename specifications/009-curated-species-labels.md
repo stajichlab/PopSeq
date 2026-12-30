@@ -105,18 +105,54 @@ in each assembly by megablast. Distance is (mismatches + gap openings) / aligned
 the nearest FusariumID strain. A label is given within distance 0.01. The method and its checks are in
 `github.com/stajichlab/GmG` `bench/F1_fusariumid/README.md`. Known weakness: FOSC species are 99.6-99.99% genome ANI
 apart and 86% of FOSC strains are within 2 tef1 differences of another FOSC species, so a FOSC label is reliable at the
-complex level and weaker at species level (same source). The complexes come from GmG
-`crates/gmg-core/data/species_complexes.tsv`, made from the same FusariumID download.
+complex level and weaker at species level (same source). The complexes come from
+`catalog/labels/species_complexes.csv` (section "Species complexes" below), made from the same FusariumID download.
 
 ### Refreshing FusariumID (2-3 times a year)
 
 1. Download the FusariumID sequence set (https://www.fusarium.org/page/ID).
-2. In GmG, rerun bench F1's genome barcoding (`bench/F1_fusariumid/run_bridge.sbatch`, then `genome_resolution.py`)
-   and `scripts/make_species_complexes.py`.
+2. Rebuild the complex table: `uv run python scripts/popseq_species_complexes.py sequencesindatabase<DATE>.zip
+   --release <YYYY-MM-DD>`, and add a `complex_sources.csv` row for the new release. In GmG, rerun bench F1's genome
+   barcoding (`bench/F1_fusariumid/run_bridge.sbatch`, then `genome_resolution.py`).
 3. Import under a new `source_id` with the new release date. Keep the old source until a curator has compared the
    two, then remove it by importing an empty table under the old id, or by deleting its rows in a reviewed commit.
 
 UNMEASURED: how many labels change between FusariumID releases.
+
+## Species complexes
+
+`catalog/labels/species_complexes.csv` maps a species name to its species complex. PopSeq owns it; GmG reads it
+(GmG `gmg run --species-complexes`, GmG issue #294) and `scripts/popseq_labels_import.py` uses it for `label_complex`.
+It is built by `scripts/popseq_species_complexes.py`.
+
+| column | meaning |
+|---|---|
+| `species` | the species name, as FusariumID, NCBI or the published list writes it |
+| `complex` | the complex name, e.g. `Fusarium oxysporum species complex (FOSC)`; a genus FusariumID lists as a group keeps the genus, e.g. `Neocosmospora (formerly Fusarium solani species complex)` |
+| `complex_code` | the abbreviation (`FOSC`, `FGSC`, ...); `FSSC` for Neocosmospora; the genus for other genus groups |
+| `parent_code` | the enclosing complex: `FSAMSC` for the FGSC, else empty |
+| `collapse` | 1 when a consumer reports the complex instead of the species. Only FOSC: its species are 99.6-99.99% genome ANI apart (GmG `bench/F1_fusariumid/README.md`) |
+| `name_source` | `fusariumid`, `published_list` (FGSC) or `synonym_rule` (a Fusarium name for a Neocosmospora species) |
+| `source_id` | a row of `catalog/labels/complex_sources.csv` (for `synonym_rule`, followed by the Neocosmospora name) |
+
+Rules:
+
+1. **FusariumID is the authority** for every complex except the FGSC (owner decision, GmG #294).
+2. **The FGSC comes from a published list.** FusariumID files the FGSC inside the F. sambucinum species complex
+   (FSAMSC) and its records do not say which species are FGSC. `catalog/labels/fgsc_species.csv` lists the 15 named
+   FGSC species of Aoki et al. 2012 (JSM Mycotoxins 62:91-102), which follows Sarver et al. 2011. The 16th FGSC
+   species of that paper is an informal *Fusarium* sp. (NRRL 34461) and has no name to match. Species described after
+   2012 are not covered.
+3. **Synonyms by rule.** Each species FusariumID files under a genus split from Fusarium (Neocosmospora, Albonectria,
+   Bisifusarium, Cyanonectria, Luteonectria, Rectifusarium and others) also gets a Fusarium name: the epithet as it
+   is, and with a neuter ending (-a to -um, -is to -e). Two of GmG's calls (*F. falciforme*, *F. floridanum*) were missed without the
+   ending change (GmG #290). The rule is not checked against a nomenclature database; a name already held by a
+   FusariumID species, or given by two species, is not added.
+
+Names the table misses: 2026-12-29, GmG's reference index (release 2026.10.5) held about 25 species names in the
+table's genera that the table does not name, for example *F. virguliforme*, *F. tucumaniae*, *F. brasiliense* and
+*F. vanettenii*; FusariumID's download has no record under those names. GmG
+`scripts/release_checks/complex_ani_check.py --index-meta` lists them. Adding them needs a curator.
 
 ## Next authorities
 
