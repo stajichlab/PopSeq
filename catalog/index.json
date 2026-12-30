@@ -1219,8 +1219,8 @@
         "curated_species",
         "curated_note"
       ],
-      "bytes": 46562,
-      "sha256": "deda356181e9b965d0e5071e26a72bd7567b55fce4f3d9bc3300545838a8b743"
+      "bytes": 48437,
+      "sha256": "63549bc8aa898365f4fa5d0f9add2edbecc0452be46f15715ad606a114f0dd5b"
     },
     "run_labels": {
       "path": "catalog/labels/run_labels.csv.gz",
@@ -1239,8 +1239,8 @@
         "label_agreement",
         "curated_species"
       ],
-      "bytes": 12743,
-      "sha256": "1f1d9a4d6722cb8234a0e453055ca84f775612d2d7f9d266ead6e2274cae2abb"
+      "bytes": 12792,
+      "sha256": "dfa49bd52e08b7894b941516f2c38e727930887d1b95477dc90879794eeef271"
     },
     "label_sources": {
       "path": "catalog/labels/sources.csv",

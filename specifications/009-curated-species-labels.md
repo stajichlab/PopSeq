@@ -83,7 +83,11 @@ each import, so it always matches `assembly_labels.csv.gz`.
    NCBI species.
 2. **A source replaces only its own rows.** Importing `source_id` X removes the earlier rows of X; rows of other
    sources are untouched. Two authorities that label the same assembly give two rows.
-3. **`curated_*` columns survive every import,** carried over by `(assembly_accession, source_id)`.
+3. **`curated_*` columns survive every import,** carried over by `(assembly_accession, source_id)`. A curator sets
+   them with `scripts/popseq_labels_curate.py --input FILE` (columns `assembly_accession, source_id, curated_species,
+   curated_note`): it changes only those two columns, refuses a row that is not in the table or has no note, and
+   carries `curated_species` to `run_labels.csv.gz`. Every `curated_note` names its evidence and the issue that
+   decided it.
 4. **Ties stay explicit.** A tie keeps every name. When the tied species share a complex, `label_complex` names it,
    so a consumer can fall back to the complex.
 5. **An unresolved assembly is kept,** with empty NCBI fields, never dropped.
