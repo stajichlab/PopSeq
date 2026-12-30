@@ -1,6 +1,6 @@
 # 007: The query interface
 
-**Status:** implemented, schema 1.3.0
+**Status:** implemented, schema 1.4.0
 **Supersedes:** nothing. Extends 001 (catalog schema) and 003 (sample sheets).
 
 ## Why this exists
@@ -62,6 +62,7 @@ checks the major number keeps working across minor bumps.
 | 1.2.0 | 2026-11-19 | added only (owner decision: minor). Run fields `effective_species` and `qc_status` in `runs` and `panel` answers (and the static API panels); flag `--include-flagged` / argument `include_flagged`; JSON keys `qc_skipped` and `qc_skipped_runs`; table `catalog/qc/sources.csv` (index table `qc_sources`) with the column `exclude_statuses`; QC columns `filed_name`, `detected_species`, `purity`, `best_share`. **Behaviour with imported data:** `runs` and `panel` skip, by default, runs whose QC finding the source lists in `exclude_statuses`, as they already skip `exclusion` rows; `--include-flagged` restores them. Until a source with `exclude_statuses` is imported the answers are unchanged |
 
 | 1.3.0 | 2026-11-21 | added only. Verb `unplaced` (CLI `popseq unplaced --placement --rank --contains --limit --format`, function `popseq.unplaced`, MCP tool `popseq_unplaced`); table `catalog/summary/unplaced_runs.csv.gz` (index table `unplaced_runs`), columns `placement`, `resolved_rank`, `ranked_taxid`, `ranked_name`, `part_species_taxids`; JSON key `unplaced_runs` in the `species --format json` answer, and a stderr caveat with the count for the other formats. Answers of the other verbs are unchanged |
+| 1.4.0 | 2026-12-29 | added only. Tables `catalog/labels/species_complexes.csv` (index table `species_complexes`; columns `species`, `complex`, `complex_code`, `parent_code`, `collapse`, `name_source`, `source_id`) and `catalog/labels/complex_sources.csv` (index table `complex_sources`), built by `scripts/popseq_species_complexes.py` (spec 009). No verb, flag or JSON key changes |
 
 The package version (`popseq.__version__`, `pyproject.toml`) is separate. It tracks
 the code, and a git tag `v<version>` marks each release.

@@ -18,7 +18,7 @@ from datetime import date
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(HERE, "catalog", "index.json")
-SCHEMA_VERSION = "1.3.0"
+SCHEMA_VERSION = "1.4.0"
 SNAPSHOT = "2026-11-06"  # the full snapshot; kept a single date for existing readers
 SNAPSHOTS = [
     {"date": "2026-11-06", "file": "cache/fungi_runs_ena_2026-11-06.tsv.gz",
@@ -119,6 +119,15 @@ TABLES = {
                           grain="one row per label source: authority, release, method, rule",
                           key="source_id",
                           built_by="scripts/popseq_labels_import.py"),
+    "species_complexes": dict(path="catalog/labels/species_complexes.csv",
+                              grain="one row per species name: the species complex it belongs to, and whether a "
+                                    "consumer reports the complex instead of the species (collapse)",
+                              key="species",
+                              built_by="scripts/popseq_species_complexes.py"),
+    "complex_sources": dict(path="catalog/labels/complex_sources.csv",
+                            grain="one row per source of species_complexes.csv rows: authority, release, reference",
+                            key="source_id",
+                            built_by="hand-edited; cited by species_complexes.csv source_id"),
     "run_curation": dict(path="catalog/labels/run_curation.csv",
                          grain="one row per run whose species a curator corrected by hand, for runs whose "
                                "BioSample has no assembly to carry an assembly-level curated_species (spec 009)",
