@@ -57,7 +57,7 @@ Rules for sources the owner decided not to trust (GmG#303): `rule_id, field, val
 organism_name`); rerun it whenever the assembly table or the rules change. Consumers drop every listed assembly (GmG
 index builds through its reference gate). First rules (2026-12-31): the Indian Biological Data Centre and its
 BioProjects PRJEB88900 and PRJEB123122, 80 assemblies: identical genomes deposited twice under names of different
-genera.
+genera. Two single deposits filed under the wrong genus (GCA_062012681.1, GCA_061350615.1) follow at assembly level.
 
 ### `sources.csv`
 

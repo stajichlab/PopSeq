@@ -1314,8 +1314,8 @@
         "decided_by",
         "date"
       ],
-      "bytes": 749,
-      "sha256": "0e719dd377fa519a063065219bddb9aba7ca6370a1003744f6aa4c367e91f7fb"
+      "bytes": 1403,
+      "sha256": "cc3d9d1eec72c48f44a767f63478bf3c24dfe50ba8a37b72e4b0e4a61f274d4f"
     },
     "suppressed_assemblies": {
       "path": "catalog/labels/suppressed_assemblies.csv.gz",
@@ -1330,8 +1330,8 @@
         "study_accession",
         "organism_name"
       ],
-      "bytes": 1377,
-      "sha256": "9835bb789eee70564fcd167dbe24fc168bfb115b8809b80512dec8d83174b876"
+      "bytes": 1530,
+      "sha256": "6b77cefd4aec1f3305d64d73eaba24852453b07568a5ca0f56cf839a878eb3f9"
     },
     "run_curation": {
       "path": "catalog/labels/run_curation.csv",
