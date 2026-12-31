@@ -154,6 +154,11 @@ table's genera that the table does not name, for example *F. virguliforme*, *F. 
 *F. vanettenii*; FusariumID's download has no record under those names. GmG
 `scripts/release_checks/complex_ani_check.py --index-meta` lists them. Adding them needs a curator.
 
+
+Complexes outside *Fusarium* come from `catalog/labels/published_complexes.csv` (columns `species, complex, complex_code,
+parent_code, collapse, source_id`; each source_id has a row in `complex_sources.csv`), merged last by the builder with
+`name_source` `published_list`. First (2026-12-31): the *Rhizopus arrhizus* complex (RAC: *R. arrhizus*, *R. delemar*, *R. oryzae*;
+Dolatabadi et al. 2014), annotation only.
 ## Next authorities
 
 - **NCBI RefSeq Targeted Loci (ITS, LSU, SSU)** for genera with no expert database, *Aspergillus* first (owner,
