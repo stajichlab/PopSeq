@@ -15,6 +15,10 @@ Sources (catalog/labels/complex_sources.csv has one row each):
                     falciforme. Only names no FusariumID species already holds, and only when one species gives that
                     name.
 
+    published       catalog/labels/published_complexes.csv: complexes outside Fusarium from a published source, one row per
+                    name with its own source_id in complex_sources.csv (first: the Rhizopus arrhizus complex,
+                    Dolatabadi et al. 2014). Merged last; a published row replaces a row of the same species.
+
 collapse = 1 for the complexes in --collapse (default FOSC): their species are not separable from a genome sketch
 (GmG bench F1 and GmG issue #294), so a consumer reports the complex instead of the species.
 
@@ -23,7 +27,10 @@ GmG bench/F1_fusariumid/parse_fusariumid.py (columns species, complex, ...). Onl
 is parsed, never executed.
 
 usage: popseq_species_complexes.py INPUT --release YYYY-MM-DD [--fgsc catalog/labels/fgsc_species.csv]
+                                   [--published catalog/labels/published_complexes.csv]
                                    [--out catalog/labels/species_complexes.csv] [--collapse FOSC]
+       popseq_species_complexes.py --published-only   (re-merge published_complexes.csv into the existing --out,
+                                                        without the FusariumID download)
 """
 from __future__ import annotations
 
@@ -152,14 +159,40 @@ def build(records: list[dict], fgsc: list[str], collapse: set[str], fid_source: 
     return rows
 
 
+def merge_published(rows: list[dict], published: list[dict]) -> list[dict]:
+    """Replace or add the published rows (name_source published_list); rows of an earlier merge whose source_id is no
+    longer in the published file are left alone only if they did not come from that file (published rows are keyed by
+    source_id, so an earlier published row that was removed from the file is removed from the table)."""
+    pub_sources = {r["source_id"] for r in published}
+    keep = {r["species"]: r for r in rows
+            if not (r.get("name_source") == "published_list" and r["source_id"] in pub_sources)}
+    for p in published:
+        keep[p["species"]] = {"species": p["species"], "complex": p["complex"], "complex_code": p["complex_code"],
+                              "parent_code": p.get("parent_code", ""), "collapse": int(p.get("collapse") or 0),
+                              "name_source": "published_list", "source_id": p["source_id"]}
+    return sorted(keep.values(), key=lambda r: r["species"])
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("input", help="FusariumID zip or FASTA, or a parsed records.tsv")
-    ap.add_argument("--release", required=True, help="FusariumID download date, YYYY-MM-DD")
+    ap.add_argument("input", nargs="?", help="FusariumID zip or FASTA, or a parsed records.tsv")
+    ap.add_argument("--release", help="FusariumID download date, YYYY-MM-DD")
+    ap.add_argument("--published", default=os.path.join(HERE, "catalog", "labels", "published_complexes.csv"))
+    ap.add_argument("--published-only", action="store_true", help="re-merge the published rows into the existing --out")
     ap.add_argument("--fgsc", default=os.path.join(HERE, "catalog", "labels", "fgsc_species.csv"))
     ap.add_argument("--out", default=os.path.join(HERE, "catalog", "labels", "species_complexes.csv"))
     ap.add_argument("--collapse", default="FOSC", help="comma-separated complex codes whose species are not named")
     a = ap.parse_args(argv)
+    with open(a.published, newline="") as fh:
+        published = list(csv.DictReader(fh))
+    if a.published_only:
+        with open(a.out, newline="") as fh:
+            rows = merge_published(list(csv.DictReader(fh)), published)
+        _write(a.out, rows)
+        print(f"{len(rows)} names, {len(published)} published rows merged -> {a.out}", file=sys.stderr)
+        return 0
+    if not a.input or not a.release:
+        ap.error("INPUT and --release are required unless --published-only")
     with open(a.fgsc, newline="") as fh:
         fgsc_rows = list(csv.DictReader(fh))
     fgsc_sources = {r["source_id"] for r in fgsc_rows}
@@ -167,13 +200,18 @@ def main(argv: list[str] | None = None) -> int:
         raise SystemExit(f"{a.fgsc}: expected one source_id, found {sorted(fgsc_sources)}")
     rows = build(read_records(a.input), [r["species"] for r in fgsc_rows], set(a.collapse.split(",")),
                  f"fusariumid_{a.release}", fgsc_sources.pop())
-    with open(a.out, "w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=COLUMNS, lineterminator="\n")
-        w.writeheader()
-        w.writerows(rows)
+    rows = merge_published(rows, published)
+    _write(a.out, rows)
     by = collections.Counter(r["name_source"] for r in rows)
     print(f"{len(rows)} names ({dict(by)}), {sum(r['collapse'] for r in rows)} collapsed -> {a.out}", file=sys.stderr)
     return 0
+
+
+def _write(path: str, rows: list[dict]) -> None:
+    with open(path, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=COLUMNS, lineterminator="\n", extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
 
 
 if __name__ == "__main__":

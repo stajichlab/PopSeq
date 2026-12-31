@@ -1281,8 +1281,8 @@
         "name_source",
         "source_id"
       ],
-      "bytes": 114763,
-      "sha256": "f510a5f1ef8d2bf49599a1b255203d4cdbe04ab4611f5a1f10ad55d4d80610c3"
+      "bytes": 115036,
+      "sha256": "aa2653cc1ff2c0278b58dc458eb342cb281f6a2e7ee5e182c925926cfee319a0"
     },
     "complex_sources": {
       "path": "catalog/labels/complex_sources.csv",
@@ -1297,8 +1297,8 @@
         "reference",
         "notes"
       ],
-      "bytes": 1455,
-      "sha256": "9e51c03026bf48cfc40b7dcebf0ba88acd1d7398d5b3dd9b3f308ca32035ed82"
+      "bytes": 2067,
+      "sha256": "54dbe014f7aaf1d6bdeb1acf8b1312184121c291d19cd5e8b9a00e4c7da4fdd5"
     },
     "suppressed_sources": {
       "path": "catalog/labels/suppressed_sources.csv",
