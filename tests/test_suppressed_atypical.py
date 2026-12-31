@@ -88,3 +88,10 @@ def test_build_adds_atypical_columns(tmp_path):
     p = str(tmp_path / "a.csv.gz")
     asm.write_csv(p, [{"assembly_accession": "GCA_1", "is_atypical": "true", "atypical_warnings": "x"}], asm.ATYPICAL_COLS)
     assert asm.read_atypical(p)["GCA_1"]["atypical_warnings"] == "x"
+
+
+def test_add_atypical_in_place():
+    rows = [{"assembly_accession": "GCA_1"}, {"assembly_accession": "GCA_2", "is_atypical": "true", "atypical_warnings": "old"}]
+    out = asm.add_atypical(rows, {"GCA_1": {"is_atypical": "true", "atypical_warnings": "contaminated"}})
+    assert (out[0]["is_atypical"], out[0]["atypical_warnings"]) == ("true", "contaminated")
+    assert (out[1]["is_atypical"], out[1]["atypical_warnings"]) == ("", "")      # not reported: cleared, not kept stale

@@ -105,8 +105,9 @@ TABLES = {
                        grain="one row per fungal GenBank assembly (GCA) in NCBI's current "
                              "assembly summary",
                        key="assembly_accession",
-                       built_by="scripts/popseq_assemblies.py build",
-                       snapshot="cache/ncbi_assembly_summary_fungi_{genbank,refseq}_2026-11-09.txt.gz"),
+                       built_by="scripts/popseq_assemblies.py build; is_atypical / atypical_warnings by add-atypical",
+                       snapshot="cache/ncbi_assembly_summary_fungi_{genbank,refseq}_2026-11-09.txt.gz; "
+                                "cache/ncbi_atypical_fungi_2026-12-31.csv.gz"),
     "assembly_labels": dict(path="catalog/labels/assembly_labels.csv.gz",
                             grain="one row per assembly and label source (spec 009)",
                             key="assembly_accession,source_id",
@@ -128,6 +129,15 @@ TABLES = {
                             grain="one row per source of species_complexes.csv rows: authority, release, reference",
                             key="source_id",
                             built_by="hand-edited; cited by species_complexes.csv source_id"),
+    "suppressed_sources": dict(path="catalog/labels/suppressed_sources.csv",
+                               grain="one row per owner-decided rule: a submitter, BioProject or assembly whose "
+                                     "assemblies consumers must not use (spec 009)",
+                               key="rule_id",
+                               built_by="hand-edited by the owner"),
+    "suppressed_assemblies": dict(path="catalog/labels/suppressed_assemblies.csv.gz",
+                                  grain="one row per assembly matched by a suppression rule",
+                                  key="assembly_accession",
+                                  built_by="scripts/popseq_suppressed.py"),
     "run_curation": dict(path="catalog/labels/run_curation.csv",
                          grain="one row per run whose species a curator corrected by hand, for runs whose "
                                "BioSample has no assembly to carry an assembly-level curated_species (spec 009)",

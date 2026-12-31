@@ -1,6 +1,6 @@
 {
   "popseq_schema": "1.4.0",
-  "generated": "2026-12-29",
+  "generated": "2026-12-31",
   "archive_snapshot": "2026-11-06",
   "archive_snapshots": [
     {
@@ -1167,8 +1167,8 @@
       "path": "catalog/kingdom/fungi_assemblies.csv.gz",
       "grain": "one row per fungal GenBank assembly (GCA) in NCBI's current assembly summary",
       "key": "assembly_accession",
-      "built_by": "scripts/popseq_assemblies.py build",
-      "snapshot": "cache/ncbi_assembly_summary_fungi_{genbank,refseq}_2026-11-09.txt.gz",
+      "built_by": "scripts/popseq_assemblies.py build; is_atypical / atypical_warnings by add-atypical",
+      "snapshot": "cache/ncbi_assembly_summary_fungi_{genbank,refseq}_2026-11-09.txt.gz; cache/ncbi_atypical_fungi_2026-12-31.csv.gz",
       "columns": [
         "assembly_accession",
         "refseq_accession",
@@ -1188,10 +1188,12 @@
         "seq_rel_date",
         "asm_submitter",
         "genome_size",
-        "excluded_from_refseq"
+        "excluded_from_refseq",
+        "is_atypical",
+        "atypical_warnings"
       ],
-      "bytes": 991112,
-      "sha256": "907425c5671cffe3b7679c3ca09c2774d11fae7ef0d8364cf22df7340d7d912a"
+      "bytes": 1000350,
+      "sha256": "6cc41366e9147e03e0caf1bf2b4814857e181295e575f70b567478ea977f59fa"
     },
     "assembly_labels": {
       "path": "catalog/labels/assembly_labels.csv.gz",
@@ -1262,8 +1264,8 @@
         "runs",
         "notes"
       ],
-      "bytes": 1116,
-      "sha256": "bcae0599de96ba5904206dc0a9e21d2a3e60dd2e9accb3c951437127fc763385"
+      "bytes": 1134,
+      "sha256": "8d28c3f8541c3fdd0b149b00a68bce4f9e65de53819d515a9b9ca4611bf8dd54"
     },
     "species_complexes": {
       "path": "catalog/labels/species_complexes.csv",
@@ -1297,6 +1299,39 @@
       ],
       "bytes": 1455,
       "sha256": "9e51c03026bf48cfc40b7dcebf0ba88acd1d7398d5b3dd9b3f308ca32035ed82"
+    },
+    "suppressed_sources": {
+      "path": "catalog/labels/suppressed_sources.csv",
+      "grain": "one row per owner-decided rule: a submitter, BioProject or assembly whose assemblies consumers must not use (spec 009)",
+      "key": "rule_id",
+      "built_by": "hand-edited by the owner",
+      "columns": [
+        "rule_id",
+        "field",
+        "value",
+        "reason",
+        "evidence",
+        "decided_by",
+        "date"
+      ],
+      "bytes": 749,
+      "sha256": "0e719dd377fa519a063065219bddb9aba7ca6370a1003744f6aa4c367e91f7fb"
+    },
+    "suppressed_assemblies": {
+      "path": "catalog/labels/suppressed_assemblies.csv.gz",
+      "grain": "one row per assembly matched by a suppression rule",
+      "key": "assembly_accession",
+      "built_by": "scripts/popseq_suppressed.py",
+      "columns": [
+        "assembly_accession",
+        "rule_ids",
+        "reasons",
+        "asm_submitter",
+        "study_accession",
+        "organism_name"
+      ],
+      "bytes": 1377,
+      "sha256": "9835bb789eee70564fcd167dbe24fc168bfb115b8809b80512dec8d83174b876"
     },
     "run_curation": {
       "path": "catalog/labels/run_curation.csv",

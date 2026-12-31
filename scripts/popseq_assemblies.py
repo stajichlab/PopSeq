@@ -120,6 +120,15 @@ def read_atypical(path: str | None) -> dict[str, dict]:
         return {r["assembly_accession"]: r for r in csv.DictReader(fh)}
 
 
+def add_atypical(rows: list[dict], atypical: dict) -> list[dict]:
+    """Set is_atypical / atypical_warnings on table rows (an assembly the API did not report gets empty fields)."""
+    for r in rows:
+        at = atypical.get(r["assembly_accession"], {})
+        r["is_atypical"] = at.get("is_atypical", "")
+        r["atypical_warnings"] = at.get("atypical_warnings", "")
+    return rows
+
+
 def blank(v: str | None) -> str:
     """NCBI writes 'na' for a missing value; the catalog writes an empty field (AGENTS.md section 8)."""
     v = (v or "").strip()
@@ -210,7 +219,19 @@ def main(argv=None) -> int:
     src.add_argument("--genbank", help="a summary snapshot (the GCAs to query)")
     src.add_argument("--table", help="or an existing fungi_assemblies.csv.gz (its assembly_accession column)")
     t.add_argument("--out", required=True, help="cache/ncbi_atypical_fungi_<date>.csv.gz")
+    m = sub.add_parser("add-atypical", help="write is_atypical / atypical_warnings into an existing table in place")
+    m.add_argument("--table", default="catalog/kingdom/fungi_assemblies.csv.gz")
+    m.add_argument("--atypical", required=True)
     a = ap.parse_args(argv)
+
+    if a.cmd == "add-atypical":
+        with gzip.open(a.table, "rt", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+        rows = add_atypical(rows, read_atypical(a.atypical))
+        write_csv(a.table, rows, OUT_COLS)
+        print(f"{a.table}: {len(rows)} assemblies, {sum(1 for r in rows if r['is_atypical'] == 'true')} atypical, "
+              f"{sum(1 for r in rows if r['is_atypical'] == '')} not reported by the API")
+        return 0
 
     if a.cmd == "atypical":
         if a.genbank:
