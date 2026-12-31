@@ -1,0 +1,4 @@
+rule_id,field,value,reason,evidence,decided_by,date
+ibdc_submitter,asm_submitter,Indian Biological Data Centre,"assemblies from this submitter are generally mislabelled: the same genomes are deposited twice under names of different genera","stajichlab/GmG#303: 16 PRJEB123122 assemblies are identical (ANI 1.000) to PRJEB88900 assemblies under other names, 14 of 16 pairs disagree (8 at genus); owner decision to suppress all data from this submitter and these BioProjects",owner,2026-12-31
+ibdc_prjeb88900,study_accession,PRJEB88900,"BioProject of mislabelled duplicate deposits","stajichlab/GmG#303",owner,2026-12-31
+ibdc_prjeb123122,study_accession,PRJEB123122,"BioProject of mislabelled duplicate deposits","stajichlab/GmG#303",owner,2026-12-31
