@@ -1,6 +1,6 @@
 {
   "popseq_schema": "1.4.0",
-  "generated": "2026-12-29",
+  "generated": "2026-12-31",
   "archive_snapshot": "2026-11-06",
   "archive_snapshots": [
     {
@@ -1262,8 +1262,8 @@
         "runs",
         "notes"
       ],
-      "bytes": 1116,
-      "sha256": "bcae0599de96ba5904206dc0a9e21d2a3e60dd2e9accb3c951437127fc763385"
+      "bytes": 1134,
+      "sha256": "8d28c3f8541c3fdd0b149b00a68bce4f9e65de53819d515a9b9ca4611bf8dd54"
     },
     "species_complexes": {
       "path": "catalog/labels/species_complexes.csv",
@@ -1279,8 +1279,8 @@
         "name_source",
         "source_id"
       ],
-      "bytes": 114763,
-      "sha256": "f510a5f1ef8d2bf49599a1b255203d4cdbe04ab4611f5a1f10ad55d4d80610c3"
+      "bytes": 115036,
+      "sha256": "aa2653cc1ff2c0278b58dc458eb342cb281f6a2e7ee5e182c925926cfee319a0"
     },
     "complex_sources": {
       "path": "catalog/labels/complex_sources.csv",
@@ -1295,8 +1295,8 @@
         "reference",
         "notes"
       ],
-      "bytes": 1455,
-      "sha256": "9e51c03026bf48cfc40b7dcebf0ba88acd1d7398d5b3dd9b3f308ca32035ed82"
+      "bytes": 2067,
+      "sha256": "54dbe014f7aaf1d6bdeb1acf8b1312184121c291d19cd5e8b9a00e4c7da4fdd5"
     },
     "run_curation": {
       "path": "catalog/labels/run_curation.csv",

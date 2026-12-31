@@ -138,3 +138,26 @@ def test_committed_table_names_the_290_gaps():
     assert t["Fusarium albosuccineum"]["complex_code"] == "Albonectria"
     assert t["Fusarium dimerum"]["complex_code"] == "Bisifusarium"
     assert t["Fusarium albidum"]["complex_code"] == "Luteonectria"
+
+
+def test_merge_published_adds_replaces_and_keeps_others():
+    rows = [{"species": "Fusarium x", "complex": "C", "complex_code": "FSSC", "parent_code": "", "collapse": 0,
+             "name_source": "fusariumid", "source_id": "fid"},
+            {"species": "Rhizopus oldname", "complex": "R", "complex_code": "RAC", "parent_code": "", "collapse": 0,
+             "name_source": "published_list", "source_id": "pub1"},
+            {"species": "Fusarium g", "complex": "G", "complex_code": "FGSC", "parent_code": "FSAMSC", "collapse": 0,
+             "name_source": "published_list", "source_id": "aoki"}]
+    pub = [{"species": "Rhizopus arrhizus", "complex": "Rhizopus arrhizus complex", "complex_code": "RAC",
+            "parent_code": "", "collapse": "0", "source_id": "pub1"}]
+    t = {r["species"]: r for r in sc.merge_published(rows, pub)}
+    assert "Rhizopus oldname" not in t           # an earlier row of the same published source, now gone from the file
+    assert t["Rhizopus arrhizus"]["name_source"] == "published_list" and t["Rhizopus arrhizus"]["collapse"] == 0
+    assert "Fusarium x" in t and "Fusarium g" in t  # other sources untouched (FGSC is published_list too)
+
+
+def test_committed_table_has_the_rhizopus_arrhizus_complex():
+    """GmG #290: R. delemar and R. arrhizus are hard to tell apart (Dolatabadi et al. 2014: var. delemar)."""
+    t = {r["species"]: r for r in _committed()}
+    for sp in ("Rhizopus arrhizus", "Rhizopus delemar", "Rhizopus oryzae"):
+        assert t[sp]["complex_code"] == "RAC" and t[sp]["collapse"] == "0"
+    assert t["Fusarium solani"]["complex_code"] == t["Fusarium falciforme"]["complex_code"] == "FSSC"

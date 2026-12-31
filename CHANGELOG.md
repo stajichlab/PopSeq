@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Rhizopus arrhizus complex** (GmG#290, owner decision 2026-12-31). `catalog/labels/published_complexes.csv` holds complexes outside *Fusarium* from a published source; `popseq_species_complexes.py` merges it (also alone, `--published-only`, without the FusariumID download). First: *R. arrhizus*, *R. delemar* and the synonym *R. oryzae* as complex RAC (annotation, collapse 0), from Dolatabadi et al. 2014 (Mycoses 57 Suppl 3:108-127, doi:10.1111/myc.12228: var. *arrhizus* and var. *delemar*). 950 names.
 - **Curated names for 30 fusarioid assemblies** (issue #66, owner decision 2026-12-30). Their NCBI species is in a different *Fusarium* species complex than the FusariumID marker label; whole-genome ANI confirms the marker complex for all 30 (nearest trusted-label genome in the marker complex, the NCBI complex 0.036-0.21 further; GmG bench F294 `confirm_labels.py`). `curated_species` is the marker species; `curated_note` gives the evidence and says when the species rests on the markers alone. 13 "*F. lateritium*" of one submission (9 FCCSC, 3 FSAMSC, 1 *Neocosmospora*), 11 "*F. oxysporum*" (FFSC, FNSC, FRSC, FSSC) and 6 others, among them GCA_002196585.2 (FUS01, *F. fujikuroi* → *F. nirenbergiae*). 17 rows of `run_labels.csv.gz` follow.
 - New `scripts/popseq_labels_curate.py`: sets `curated_species` / `curated_note` from a table, and nothing else (spec 009 rule 3).
 ## 2026-12-29: species complex table; schema 1.4.0 (GmG issue #294)
