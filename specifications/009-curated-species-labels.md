@@ -25,6 +25,8 @@ catalog/kingdom/fungi_assemblies.csv.gz   one row per fungal GenBank assembly (N
 catalog/labels/sources.csv                one row per label source (the registry)
 catalog/labels/assembly_labels.csv.gz     one row per assembly and source
 catalog/labels/run_labels.csv.gz          the labels carried to runs of the same BioSample
+catalog/labels/suppressed_sources.csv     owner-decided rules: sources whose assemblies consumers must not use
+catalog/labels/suppressed_assemblies.csv.gz  those rules expanded to one row per assembly
 ```
 
 ### `fungi_assemblies.csv.gz`
@@ -37,6 +39,25 @@ field. `species_name` is the NCBI taxonomy name of `species_taxid` from `catalog
 when the map does not hold it. A suppressed assembly is not in NCBI's current summary and so not in the table.
 
 Snapshot 2026-11-09: 26,826 assemblies, 26,819 with a BioSample, 669 with a RefSeq copy.
+
+Columns `is_atypical` (`true` / `false`; empty when NCBI did not report the assembly) and `atypical_warnings`
+(`;`-joined) carry NCBI's atypical flag, which `assembly_summary.txt` lacks: the Datasets genome report field
+`assembly_info.atypical` (`is_atypical`, `warnings`), the flag behind `datasets download genome --exclude-atypical`.
+`popseq_assemblies.py atypical` fetches it (Datasets API v2, batches of 1,000) into
+`cache/ncbi_atypical_fungi_<date>.csv.gz`; `build --atypical` or `add-atypical` writes it into the table.
+Fetch of 2026-12-31: 26,819 of 26,826 reported, 838 atypical. Its warnings use the wording of `excluded_from_refseq`,
+but not every exclusion reason is atypical (`derived from metagenome` and `genus undefined` are not).
+
+### `suppressed_sources.csv` and `suppressed_assemblies.csv.gz`
+
+Rules for sources the owner decided not to trust (GmG#303): `rule_id, field, value, reason, evidence, decided_by, date`.
+`field` is `asm_submitter`, `study_accession` or `assembly_accession` (with version); a rule matches an assembly of
+`fungi_assemblies.csv.gz` whose field equals `value` exactly. `scripts/popseq_suppressed.py` expands the rules to
+`suppressed_assemblies.csv.gz` (`assembly_accession, rule_ids, reasons, asm_submitter, study_accession,
+organism_name`); rerun it whenever the assembly table or the rules change. Consumers drop every listed assembly (GmG
+index builds through its reference gate). First rules (2026-12-31): the Indian Biological Data Centre and its
+BioProjects PRJEB88900 and PRJEB123122, 80 assemblies: identical genomes deposited twice under names of different
+genera. Two single deposits filed under the wrong genus (GCA_062012681.1, GCA_061350615.1) follow at assembly level.
 
 ### `sources.csv`
 
@@ -168,6 +189,8 @@ Dolatabadi et al. 2014), annotation only.
 ## Changes
 
 - 2026-11-09: first draft, with the assembly table and the FusariumID labels from GmG bench F1 as the first source.
+- 2026-12-31: additive: `is_atypical` and `atypical_warnings` in `fungi_assemblies.csv.gz`; `suppressed_sources.csv`
+  and `suppressed_assemblies.csv.gz` (GmG#303).
 
 ## Run-level curation (added 2026-11-19)
 

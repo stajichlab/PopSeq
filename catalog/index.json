@@ -1167,8 +1167,8 @@
       "path": "catalog/kingdom/fungi_assemblies.csv.gz",
       "grain": "one row per fungal GenBank assembly (GCA) in NCBI's current assembly summary",
       "key": "assembly_accession",
-      "built_by": "scripts/popseq_assemblies.py build",
-      "snapshot": "cache/ncbi_assembly_summary_fungi_{genbank,refseq}_2026-11-09.txt.gz",
+      "built_by": "scripts/popseq_assemblies.py build; is_atypical / atypical_warnings by add-atypical",
+      "snapshot": "cache/ncbi_assembly_summary_fungi_{genbank,refseq}_2026-11-09.txt.gz; cache/ncbi_atypical_fungi_2026-12-31.csv.gz",
       "columns": [
         "assembly_accession",
         "refseq_accession",
@@ -1188,10 +1188,12 @@
         "seq_rel_date",
         "asm_submitter",
         "genome_size",
-        "excluded_from_refseq"
+        "excluded_from_refseq",
+        "is_atypical",
+        "atypical_warnings"
       ],
-      "bytes": 991112,
-      "sha256": "907425c5671cffe3b7679c3ca09c2774d11fae7ef0d8364cf22df7340d7d912a"
+      "bytes": 1000350,
+      "sha256": "6cc41366e9147e03e0caf1bf2b4814857e181295e575f70b567478ea977f59fa"
     },
     "assembly_labels": {
       "path": "catalog/labels/assembly_labels.csv.gz",
@@ -1297,6 +1299,39 @@
       ],
       "bytes": 2067,
       "sha256": "54dbe014f7aaf1d6bdeb1acf8b1312184121c291d19cd5e8b9a00e4c7da4fdd5"
+    },
+    "suppressed_sources": {
+      "path": "catalog/labels/suppressed_sources.csv",
+      "grain": "one row per owner-decided rule: a submitter, BioProject or assembly whose assemblies consumers must not use (spec 009)",
+      "key": "rule_id",
+      "built_by": "hand-edited by the owner",
+      "columns": [
+        "rule_id",
+        "field",
+        "value",
+        "reason",
+        "evidence",
+        "decided_by",
+        "date"
+      ],
+      "bytes": 1403,
+      "sha256": "cc3d9d1eec72c48f44a767f63478bf3c24dfe50ba8a37b72e4b0e4a61f274d4f"
+    },
+    "suppressed_assemblies": {
+      "path": "catalog/labels/suppressed_assemblies.csv.gz",
+      "grain": "one row per assembly matched by a suppression rule",
+      "key": "assembly_accession",
+      "built_by": "scripts/popseq_suppressed.py",
+      "columns": [
+        "assembly_accession",
+        "rule_ids",
+        "reasons",
+        "asm_submitter",
+        "study_accession",
+        "organism_name"
+      ],
+      "bytes": 1530,
+      "sha256": "6b77cefd4aec1f3305d64d73eaba24852453b07568a5ca0f56cf839a878eb3f9"
     },
     "run_curation": {
       "path": "catalog/labels/run_curation.csv",
